@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+*.log
+.ipynb_checkpoints/
+# 代码产物（make all 重新生成，不入库）
+data/clean/
+reports/
